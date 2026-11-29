@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T14:16:28.377542+00:00",
+  "checked_at": "2026-11-29T14:19:33.505772+00:00",
   "expected_sources": 21,
   "reachable_sources": 21,
   "failed_sources": 0,
@@ -11,7 +11,7 @@
       "url": "https://www.grandcasinobaden.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "220eb0bb9d5f8d51e42442b7d82ade7cf54a66eb5f469a1c99e319989001c4b7",
+      "sha256": "9b37cc2907033b5e5d49af16c4eceeb1566a9144b2064ef946ebe760807010dd",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -22,7 +22,7 @@
       "url": "https://www.casinoragaz.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "b1715b2d18f125c167ea567531396fded00117051298e31fd6b25b2270c59658",
+      "sha256": "92080cb67c41adafd3c38cc13fa39f90a912c5be445c2e3e28e92c864f7f2e84",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -33,7 +33,7 @@
       "url": "https://www.grandcasinobasel.com/",
       "ok": true,
       "status": 200,
-      "sha256": "5af84ce8b74bb6e3ff1ac71b28bd03d5a53ec6ca8b1adf97919108bcb094df86",
+      "sha256": "6cd08c625223dc80cfa475138be9627eb1b328351b95890d7df9aedc7a75abe1",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -44,7 +44,7 @@
       "url": "https://www.grandcasino-bern.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "432d86f8888c59750fda3ed9fd039a6d74a2ff48d3ba5f98b2195c0d463c2cd8",
+      "sha256": "57bd7dd0d51e14e5f3f0ea7f874c9db0ad6c1cc4afe4d4227bd093021610398c",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -55,7 +55,7 @@
       "url": "https://www.casinosbarriere.com/courrendlin",
       "ok": true,
       "status": 200,
-      "sha256": "69b5e99d842fdda5dcbc7462c9ab88160285478a17759a61b4c6f06ccbb4520e",
+      "sha256": "bf2dd0c20f876964ec8c3b26dbab06c08dd0ecdfa60a48c9e75c952b3795ce17",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -66,7 +66,7 @@
       "url": "https://www.circuscasino.fr/fr/casinos/crans-montana/",
       "ok": true,
       "status": 200,
-      "sha256": "9aff7dfe98b5735b7199913cdc1b1275e78802684252e60035ddabbc119a72a9",
+      "sha256": "da51353f6da400e67c282b8c6d79f4386be29a2a1f477eec5e063914f1db9e62",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -77,7 +77,7 @@
       "url": "https://www.casinodavos.ch/poker/",
       "ok": true,
       "status": 200,
-      "sha256": "92d7894fcc7ec896a80ba7e42c282c3184c781c86eb460e8431165e77419b6c5",
+      "sha256": "5575dee516eab747a9a12d2db81f2a5e2a046396ab0200c3c924217c5f2c7547",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -88,7 +88,7 @@
       "url": "https://www.casinosbarriere.com/fribourg",
       "ok": true,
       "status": 200,
-      "sha256": "395407c71df4bd24a8f777426b5b9ef0b9db4eb802fa58cb296fba1805b50bba",
+      "sha256": "932d1c23ab586f1e23e3963216b5041073a56530b13d86fdf3ad82acf4953b98",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -99,7 +99,7 @@
       "url": "https://www.casino-interlaken.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "917c2d9d52a17c5513607f4f9e9a0c81a5f8bf09b476d704c3d31cd039e0e550",
+      "sha256": "009b8d1a3e6e6c8fb977c868efad747866723127bfa40d5b3391940de0697dc2",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -110,7 +110,7 @@
       "url": "https://www.casinolocarno.ch/it/homepage",
       "ok": true,
       "status": 200,
-      "sha256": "a6b87ca0f2a0c8167e32ec40a679de113c85d3cdb1f2afe25aa0b322903838f6",
+      "sha256": "75d482194533d7b099680101e16140bf91466bb1f18bcb48eb80740bea966cd8",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -121,7 +121,7 @@
       "url": "https://www.casinolugano.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "433b40baf6c9cb9f995365ce7182bfd03e2e1cbcdac3091983d5799ebe86f9ec",
+      "sha256": "867f2a2c00fb1cc2e25ce4e5bb9f76d4d58784e122b53bcdd5792a25eb68aa37",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -154,7 +154,7 @@
       "url": "https://www.pasino.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "44245f852521e71fb7b0deab47a9b94a836757deaf8dd70ba326b8bcf79e76eb",
+      "sha256": "65389b3667adb34a36444c5716ae08f5523d3e63c9a03f808246213387c9db18",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -165,7 +165,7 @@
       "url": "https://www.casinosbarriere.com/montreux",
       "ok": true,
       "status": 200,
-      "sha256": "fae20f646f268b82e0ecba14c2330acfb12b836ee96a18ee1783c363b18cff81",
+      "sha256": "253cbbe84b286f743bfbeef51d8628d6ad840ab975b13f1c906997a05fa0ef19",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -176,7 +176,7 @@
       "url": "https://www.casino-neuchatel.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "2804ca32cf460c1f21ba5da07089d64e939dd4fd189c25af8fdf3a8b56b30652",
+      "sha256": "6911ccfe341b79d4fbf20d29f3c225aff84ff327313a961315f3aae1cecf8c4e",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -187,7 +187,7 @@
       "url": "https://www.swisscasinos.ch/en/pfaffikon-0",
       "ok": true,
       "status": 200,
-      "sha256": "ff164862aea498a135ef43a1706ea792c52368159cb402f4a05d5e7bb19370bb",
+      "sha256": "46b5d0379ddc2a4f4b5a03adda06e071a9ce01f9bd27d6e0d78657ff48fd5510",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -198,7 +198,7 @@
       "url": "https://grandcasinoprilly.com/",
       "ok": true,
       "status": 200,
-      "sha256": "ce0ebfbeb1e3f0bf8d30343d7d6d4e940ceea4cb99381978149d4965791f989d",
+      "sha256": "6c975b34a7ec03b4a73779aa2b6f11aa88721df5a1497e06bd9caa5777359c27",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -209,7 +209,7 @@
       "url": "https://www.swisscasinos.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "f8e93c19821fb6c7d52eea2cf7ad8242e8f8687f3d6734e4d9cd7c0c778926d6",
+      "sha256": "b567f19d078dd674f387e112550d1f43e78c69100f51020ccb9184a763ad54be",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -220,7 +220,7 @@
       "url": "https://www.swisscasinos.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "f8e93c19821fb6c7d52eea2cf7ad8242e8f8687f3d6734e4d9cd7c0c778926d6",
+      "sha256": "b567f19d078dd674f387e112550d1f43e78c69100f51020ccb9184a763ad54be",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
@@ -231,7 +231,7 @@
       "url": "https://www.swisscasinos.ch/",
       "ok": true,
       "status": 200,
-      "sha256": "f8e93c19821fb6c7d52eea2cf7ad8242e8f8687f3d6734e4d9cd7c0c778926d6",
+      "sha256": "b567f19d078dd674f387e112550d1f43e78c69100f51020ccb9184a763ad54be",
       "error": null,
       "attempts": 1,
       "status_label": "reachable"
